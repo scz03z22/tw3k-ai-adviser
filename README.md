@@ -11,16 +11,14 @@
 | ![点改革](img/reform.jpg) | ![打仗](img/battle.jpg) |
 | 「那帮我点了吧。」推荐的改革点亮 | 「将领给我。」自己只带 3 名将领，其余 18 队归副官 |
 
-演示视频：（B 站链接）
-
 ## 下载
 
-| 文件 | 大小 | 要不要下 |
-| --- | --- | --- |
-| [tw3k-adviser.zip](https://github.com/scz03z22/tw3k-ai-adviser/releases/latest/download/tw3k-adviser.zip) | 约 3 MB | 必下 |
-| [tw3k-adviser-voice.zip](https://github.com/scz03z22/tw3k-ai-adviser/releases/download/voice-1/tw3k-adviser-voice.zip) | 854 MB | 想用嘴下令再下。识别在你自己电脑上跑，不联网 |
+| 文件 | 大小 | 要不要下 | 百度网盘 |
+| --- | --- | --- | --- |
+| [tw3k-adviser.zip](https://github.com/scz03z22/tw3k-ai-adviser/releases/latest/download/tw3k-adviser.zip) | 约 3 MB | 必下 | [本体](https://pan.baidu.com/s/11JFv17lH-uomrcLdximoFg?pwd=tw3k) |
+| [tw3k-adviser-voice.zip](https://github.com/scz03z22/tw3k-ai-adviser/releases/download/voice-1/tw3k-adviser-voice.zip) | 854 MB | 想用嘴下令再下。识别在你自己电脑上跑，不联网 | [语音包](https://pan.baidu.com/s/1byt8CVuC1_vYcq8mmTE4xg?pwd=tw3k) |
 
-GitHub 下不动，走网盘：（网盘链接）
+GitHub 下不动就点最右边一列，提取码都是 `tw3k`。
 
 要 64 位 Win10 / Win11 和 Steam 版三国。不用 Mod 管理器，不改游戏目录。
 
