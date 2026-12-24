@@ -2,7 +2,7 @@
 
 《全面战争：三国》单人史实战役里，用嘴下令的副官。
 
-![本体下载](https://img.shields.io/github/downloads/scz03z22/tw3k-ai-adviser/tw3k-adviser.zip?label=%E6%9C%AC%E4%BD%93%E4%B8%8B%E8%BD%BD&color=b3261e) ![语音包下载](https://img.shields.io/github/downloads/scz03z22/tw3k-ai-adviser/tw3k-adviser-voice.zip?label=%E8%AF%AD%E9%9F%B3%E5%8C%85%E4%B8%8B%E8%BD%BD&color=555555)
+![本体下载](https://img.shields.io/github/downloads/scz03z22/tw3k-ai-adviser/tw3k-adviser.zip?label=%E6%9C%AC%E4%BD%93%E4%B8%8B%E8%BD%BD&color=b3261e&displayAssetName=false) ![语音包下载](https://img.shields.io/github/downloads/scz03z22/tw3k-ai-adviser/tw3k-adviser-voice.zip?label=%E8%AF%AD%E9%9F%B3%E5%8C%85%E4%B8%8B%E8%BD%BD&color=555555&displayAssetName=false)
 
 | | |
 | --- | --- |
