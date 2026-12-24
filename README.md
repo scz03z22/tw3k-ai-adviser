@@ -17,8 +17,8 @@
 
 | 文件 | 大小 | 要不要下 |
 | --- | --- | --- |
-| [tw3k-adviser.zip](../../releases/latest/download/tw3k-adviser.zip) | 约 3 MB | 必下 |
-| [tw3k-adviser-voice.zip](../../releases/download/voice-1/tw3k-adviser-voice.zip) | 854 MB | 想用嘴下令再下。识别在你自己电脑上跑，不联网 |
+| [tw3k-adviser.zip](https://github.com/scz03z22/tw3k-ai-adviser/releases/latest/download/tw3k-adviser.zip) | 约 3 MB | 必下 |
+| [tw3k-adviser-voice.zip](https://github.com/scz03z22/tw3k-ai-adviser/releases/download/voice-1/tw3k-adviser-voice.zip) | 854 MB | 想用嘴下令再下。识别在你自己电脑上跑，不联网 |
 
 GitHub 下不动，走网盘：（网盘链接）
 
